@@ -1,0 +1,7 @@
+AURA, crédits
+
+Titres : Sofia Sans Extra Condensed, (c) 2019 The Sofia Sans Project Authors, SIL Open Font License 1.1 (openfontlicense.org)
+Kanji : Reggae One, (c) 2020 The Reggae Project Authors, SIL Open Font License 1.1 (openfontlicense.org)
+Voix : fabriquées avec Piper. « Rival » : voix « tom », projet French-tts-model-piper (AGPLv3). « Sensei » : voix « siwis », base SIWIS (CC BY 4.0).
+Images : créées par IA pour cette appli, personnage original.
+Code : Preact (licence MIT).
