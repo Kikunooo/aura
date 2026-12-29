@@ -1,8 +1,21 @@
 AURA, crédits
 
+Musiques de Radio AURA (Pixabay, licence de contenu Pixabay) :
+- « Brazilian Phonk » et « Phonk Hard », sub_clair
+- « Brazilian Funk », Moodmode
+- « Midnight Phonk », Alex_MakeMusic
+
+Voix
+- « Héros » et une partie des bruitages : créés avec ElevenLabs (elevenlabs.io), usage personnel non commercial.
+- « Sensei » : fabriquée avec Piper, voix « siwis », base SIWIS (CC BY 4.0).
+- « Kaze » : fabriquée avec Supertonic (Supertone, code MIT, modèle OpenRAIL-M).
+- Koto, shamisen, cuivres et tambours : banque de sons GeneralUser GS, de S. Christian Collins.
+
 Titres : Sofia Sans Extra Condensed, (c) 2019 The Sofia Sans Project Authors, SIL Open Font License 1.1 (openfontlicense.org)
 Kanji : Reggae One, (c) 2020 The Reggae Project Authors, SIL Open Font License 1.1 (openfontlicense.org)
-Voix « Héros » et tous les bruitages : créés avec ElevenLabs (elevenlabs.io), usage personnel non commercial.
-Voix « Sensei » : fabriquée avec Piper, voix « siwis », base SIWIS (CC BY 4.0).
 Images : créées par IA pour cette appli, personnages originaux.
-Code : Preact (licence MIT).
+
+Code
+- Preact (licence MIT).
+- Encodeur MP3 : LAME (lame.sourceforge.net), par lamejs 1.2.7 (@breezystack/lamejs), licence LGPL 3.0. Version modifiée pour AURA : son code est dans licences/lame-modifie.js, la licence dans licences/LGPL-3.0.txt et licences/GPL-3.0.txt.
+- Décodeur MP3 : mpg123-decoder 1.0.3 d'Ethan Halsall (licence MIT, github.com/eshaz/wasm-audio-decoders), qui contient libmpg123 (mpg123.org, licence LGPL 2.1).
