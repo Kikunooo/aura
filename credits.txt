@@ -1,19 +1,27 @@
 AURA, crédits
 
-Musiques de Radio AURA (Pixabay, licence de contenu Pixabay) :
-- « Brazilian Phonk » et « Phonk Hard », sub_clair
+Musiques de Radio AURA
+Pixabay (licence de contenu Pixabay) :
+- « Phonk Hard », « Drift Phonk », « Gym Phonk » et « Brazilian Phonk », sub_clair
+- « Phonk » et « Phonk Gym », apalonbeats
+- « Gym Phonk », Kulakovka
+- « Gym Phonk », MondaMusic
+- « Sport Phonk », Echoes of Lumen
 - « Brazilian Funk », Moodmode
 - « Midnight Phonk », Alex_MakeMusic
+Annoncé libre de droits par l'artiste :
+- « ROBOPHONK », Lazerpunk & Infraction (lazerpunk.bandcamp.com)
 
 Voix
-- « Héros » et une partie des bruitages : créés avec ElevenLabs (elevenlabs.io), usage personnel non commercial.
+- « Kaze », « Héros » et une partie des bruitages : créés avec ElevenLabs (elevenlabs.io), usage personnel non commercial.
 - « Sensei » : fabriquée avec Piper, voix « siwis », base SIWIS (CC BY 4.0).
-- « Kaze » : fabriquée avec Supertonic (Supertone, code MIT, modèle OpenRAIL-M).
 - Koto, shamisen, cuivres et tambours : banque de sons GeneralUser GS, de S. Christian Collins.
 
 Titres : Sofia Sans Extra Condensed, (c) 2019 The Sofia Sans Project Authors, SIL Open Font License 1.1 (openfontlicense.org)
 Kanji : Reggae One, (c) 2020 The Reggae Project Authors, SIL Open Font License 1.1 (openfontlicense.org)
 Images : créées par IA pour cette appli, personnages originaux.
+
+Corps en 3D : fait avec MakeHuman et MPFB (CC0), muscles et gestes créés pour AURA.
 
 Code
 - Preact (licence MIT).
