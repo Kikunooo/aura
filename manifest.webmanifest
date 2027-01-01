@@ -2,7 +2,7 @@
   "id": "./",
   "name": "AURA",
   "short_name": "AURA",
-  "description": "Chaque minute de sport fait mal à ton boss.",
+  "description": "Gagne de l’aura en faisant du sport, bats des boss, monte en rang.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
